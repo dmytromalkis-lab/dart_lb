@@ -1,0 +1,32 @@
+// ПОРІВНЯННЯ ДЛЯ ПУНКТУ 3. Не входить у збірку проєкту (розширення .txt).
+// Первинні конструктори потребують Dart SDK 3.13 або новішого
+// (sdk: ^3.13.0 у pubspec.yaml). Проєкт зібрано під Dart 3.3.
+
+// ---- А. Традиційний запис (Dart 3.3) -------------------------------
+class ProductCard {
+  const ProductCard(
+    this.sku,
+    this.name,
+    this.category,
+    this.quantity,
+    this.price,
+    this.lastSupply,
+  );
+
+  final String sku;
+  final String name;
+  final ProductCategory category;
+  final int quantity;
+  final double price;
+  final DateTime lastSupply;
+}
+
+// ---- Б. Первинний конструктор (Dart 3.13) --------------------------
+class const ProductCard(
+  final String sku,
+  final String name,
+  final ProductCategory category,
+  final int quantity,
+  final double price,
+  final DateTime lastSupply,
+);
